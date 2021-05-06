@@ -29,7 +29,7 @@ Tasks:
 3. Convert ODOMETER to miles per year
 4. Check and clean WEIGHT and WEIGHT_CLASS to see if we can use this feature
 
-# 2021_04_04
+# 2021_05_04
 
 Notes Tuesday Team-Meeting <br>
 - We only look at OVERALL_RESULT == 'P' or 'F'
@@ -65,3 +65,100 @@ Praise:
 - Good communication
 - Glad to hear other's perspectives
 - Mentors happy with content of our presentations
+
+# 2021_04_30
+
+Feedback G:
+
+- Model year for car is often one year predated
+- Consider typos in data entry especially in car make/model
+- Consider that dropping data can make the failed group small
+- Creation of 'Age' variable is a good idea
+- Good data cleaning
+- Check fail/pass distributions after data cleaning
+- Good decision to drop the 'A' and 'O' rows
+- Take first test of day, rather than last
+- Question from mentors - how where the correlations calculated?
+- Have a look at the pd.corr documentation and play around with the correlation calculation options
+- Don't take the correlation plots too seriously for now - have a look at the effect of outliers
+- Keep in mind that zip code (and car make) correlate with SES (socio-economic status)
+- Potentiall use car previous test history to generate more features
+- Consider the difference between two tests
+
+Feedback I
+
+- Good to keep question over the plot
+- Good to understand Cylinder + ESC variables
+- CO2 values interesting but check for missing values and keep that information close to plot
+- The question with missing values is always, why are the missing? Randomly or due to a pattern.
+
+Feedback E
+
+- Repairs interesting, but largest category is 'Other', so perhaps not so much information here
+
+What to focus on in upcoming week?
+
+I - combine analysis with G's work <br>
+G - Cleaning eg. filling missing values
+
+Features to focus on:
+
+Age, Odometer, Delta-Test, Engine Size, ESC
+
+Look at which features are related.
+Consider combining them.
+Regarding pandas 'categorical' dtype - read documentation and update group
+
+Other comments
+
+- Bootstrapping problem, for new customer use one model, for returning customer second model, but keep this in mind for the future
+- Have a look at the reliability of each testing center
+- Keep in mind there is a fine line to walk in fixing missing values and the time one invests in this
+- For our top features we should 1. Know current state of data 2. Have plan to improve the state (e.g. missing value filling)
+- Reflect on teamwork for the retrospective, what works? what could work better?
+
+# 2021_04_28
+Team meeting:
+
+G split the table into:
+1. Car Features
+2. Emission Test
+3. Visual Test
+4. OBD
+5. Repairs
+
+G started by examining the Target, saw large bias.
+
+Q: What your approach to EDA and why?
+
+G:
+She learnt to look at the target first.
+Then for bigger data sets start by looking at related features first.
+For smaller data sets explore by data type (categorical, numerical, cyclical (e.g. date/time, day using sin, cos), geographic data.
+
+I:
+She was taught that every look at the data is a comparison, thus raising the likelihood of a false positive. Take a more hypothesis driven approach to EDA, for example "Older cars pollute more".
+
+# 2021_04_22
+
+Client Presentation Feedback <br>
+1. Do more expectations management
+-Ask client more about what exactly their concern is
+-Consider scenario in which the model does not give an answer
+-Consider scenario in which the model gives the wrong answer
+-Find out from the client if they are more worried about a false positive or a false negative
+-Give client levels of risk
+2. There was not balance between the two solutions we presented
+3. Ending was abrupt
+4. Summary should also include a mention of next steps
+5. Prototypes and mockups are gold, having the website in the presentation was great
+6. Ask more specific questions from the client like "Would it be possible to go to a testing center and observe?"
+7. In dealing with doubts about the feasibility of a proposed project: if there is a very specific doubt, for example "I need car tyre information, will it be available" directly ask the client. If it is more general ask yourself, "What is the most I can get out of this data?" "Is that still valuable?"
+
+Preparation for Meeting on 29th April 2021
+1. Carry out EDA
+2. Useful to have a hypothesis in mind before doing visualizations
+3. Think of EDA as "Interviewing your data"
+4. Consider which columns to prioritize
+5. Feel free to adapt the project as we learn the data
+6. Think about the base line model from the eda
