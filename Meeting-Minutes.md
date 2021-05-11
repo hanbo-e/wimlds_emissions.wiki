@@ -1,4 +1,15 @@
-# 2020_05_06
+# 2021_05_11
+* E presented 2 heuristics and Decision Tree
+* Heuristic 2 doing better than DT as far as precision
+* G suggested switching the positive class in calculating the recall
+* There are strange repeating number values in ODOMETER
+* I going to research a good cut-off value for ODOMETER reading
+* I going to check reliability of testing sites
+* All missing values in WEIGHT are from first weight class
+* Any additional data cleaning can be added to G's data.py file
+* G going to take another look at features of the failing class
+
+# 2021_05_06
 * Meet next Thursday as planned
 Feedback on I's presentation:
 * Nice use of plots
