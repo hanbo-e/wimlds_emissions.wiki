@@ -1,3 +1,26 @@
+# 2021_05_13
+* Use test data instead of training data for calculating precision and recall
+* Depth of 86 with only two features is excessive
+* It is probably too early for cost complexity pruning
+* Keep adding features to model
+* Add a sense of scale to the client question, e.g. "If there was a 10% chance that cars are pulled in but pass the test [...]"
+* Tell client there is always a trade off between precision and recall
+* Frame client question in terms of "what would be better" not "what would be worse"
+* Keep track of model versions in a spreadsheet for example
+* Sometimes a even a small improvement in predicition is meaningful for a business
+* In worse case one can suggest to the client how they can improve their data collection
+* Ask yourself "What data do I wish I had?"
+* It is important to interview the people who collect and use the data
+* Ask to go to testing station
+* For next week add features weight and make
+* Look at the top makes, group the others as 'other'
+* Use dummy variables for encoding categorical data
+* Why add features to the same model instead of trying a different type of model?
+* Look at learning curve to identify overfitting
+* Compare models on same set of features
+* A baseline model is a combination of the model type + initial choice of features
+
+* 
 # 2021_05_11
 * E presented 2 heuristics and Decision Tree
 * Heuristic 2 doing better than DT as far as precision
