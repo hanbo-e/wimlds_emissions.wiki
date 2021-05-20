@@ -38,6 +38,10 @@ Regarding communicating precision and recall to client:
 </details>
 
 # 2021_05_13
+
+<details>
+<summary>Minutes</summary>
+
 * Use test data instead of training data for calculating precision and recall
 * Depth of 86 with only two features is excessive
 * It is probably too early for cost complexity pruning
@@ -59,8 +63,14 @@ Regarding communicating precision and recall to client:
 * Compare models on same set of features
 * A baseline model is a combination of the model type + initial choice of features
 
-* 
+</details>
+
 # 2021_05_11
+
+<details>
+<summary>Minutes</summary>
+
+
 * E presented 2 heuristics and Decision Tree
 * Heuristic 2 doing better than DT as far as precision
 * G suggested switching the positive class in calculating the recall
@@ -102,7 +112,15 @@ Tasks:
 3. Convert ODOMETER to miles per year
 4. Check and clean WEIGHT and WEIGHT_CLASS to see if we can use this feature
 
+</details>
+
+
 # 2021_05_04
+
+<details>
+<summary>Minutes</summary>
+
+
 
 Notes Tuesday Team-Meeting <br>
 - We only look at OVERALL_RESULT == 'P' or 'F'
@@ -139,7 +157,15 @@ Praise:
 - Glad to hear other's perspectives
 - Mentors happy with content of our presentations
 
+</details>
+
+
 # 2021_04_30
+
+<details>
+<summary>Minutes</summary>
+
+
 
 Feedback G:
 
@@ -190,7 +216,15 @@ Other comments
 - For our top features we should 1. Know current state of data 2. Have plan to improve the state (e.g. missing value filling)
 - Reflect on teamwork for the retrospective, what works? what could work better?
 
+</details>
+
+
 # 2021_04_28
+
+<details>
+<summary>Minutes</summary>
+
+
 Team meeting:
 
 G split the table into:
@@ -212,7 +246,15 @@ For smaller data sets explore by data type (categorical, numerical, cyclical (e.
 I:
 She was taught that every look at the data is a comparison, thus raising the likelihood of a false positive. Take a more hypothesis driven approach to EDA, for example "Older cars pollute more".
 
+</details>
+
+
 # 2021_04_22
+
+<details>
+<summary>Minutes</summary>
+
+
 
 Client Presentation Feedback <br>
 1. Do more expectations management
@@ -235,3 +277,5 @@ Preparation for Meeting on 29th April 2021
 4. Consider which columns to prioritize
 5. Feel free to adapt the project as we learn the data
 6. Think about the base line model from the eda
+
+</details>
