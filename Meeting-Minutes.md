@@ -81,7 +81,14 @@ Regarding communicating precision and recall to client:
 * Any additional data cleaning can be added to G's data.py file
 * G going to take another look at features of the failing class
 
+</details>
+
+
 # 2021_05_06
+
+<details>
+<summary>Minutes</summary>
+
 * Meet next Thursday as planned
 Feedback on I's presentation:
 * Nice use of plots
