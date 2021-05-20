@@ -1,4 +1,5 @@
 # 2021_05_20
+<details open>
 Regarding communicating precision and recall to client:
 * Anchor numbers in scale familiar to client
 * Compare to current practice precision and recall (93% cars passing)
@@ -31,7 +32,7 @@ Regarding communicating precision and recall to client:
 * Run a random forest
 * Visualization for client
 * Think about what will happen to the data once we change the system
-
+</details>
 
 # 2021_05_13
 * Use test data instead of training data for calculating precision and recall
