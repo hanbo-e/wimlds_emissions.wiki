@@ -1,5 +1,6 @@
 # 2021_05_20
 <details open>
+<summary>Minutes</summary>
 Regarding communicating precision and recall to client:
 * Anchor numbers in scale familiar to client
 * Compare to current practice precision and recall (93% cars passing)
