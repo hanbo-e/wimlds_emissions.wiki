@@ -1,5 +1,5 @@
 # 2021_05_20
-<details open>
+<details>
 <summary>Minutes</summary>
 Regarding communicating precision and recall to client:
 * Anchor numbers in scale familiar to client
