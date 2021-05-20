@@ -4,29 +4,29 @@ Regarding communicating precision and recall to client:
 * Compare to current practice precision and recall (93% cars passing)
 * Use a table or waffle chart to visualize this for client
 * Name the options in terms of analogy e.g. 'Big Net Option' vs. 'Small Trap Option'
-Question from mentors:
+<br>Question from mentors:
 * What are we trying to get by comparing features in pairs?
 * - See which features are best
 * Why optimize for recall?
 * - Seems fitting for the client
 * Why do we think the model is underfitting?
 * - Low train and test score
-Comments from mentors:
+<br>Comments from mentors:
 * If model is not overfitting, but we are not happy with model performance, then by definition we are underfitting.
 * We might have too high expectations, 75% recall is not so bad in business
-How to fix underfitting:
+<br>How to fix underfitting:
 * More features
 * More complex model, or model better suited to data
 * Less regularization
-How to fix overfitting:
+<br>How to fix overfitting:
 * More data points
 * Regularization
 * (For trees max_depth could be thought of as a type of regularization)
 * Pruning (for trees)
-Regarding dirty data:
+<br>Regarding dirty data:
 * In real-life, we might end up buying the metadata of the cars and filling it in to improve our model
 * Get used to the feeling of dread of training models on bad data
-What next:
+<br>What next:
 * Add more features to tree
 * Run a random forest
 * Visualization for client
