@@ -1,3 +1,15 @@
+# 2021_05_25
+<details>
+<summary>Minutes</summary>
+
+* Find the makes to convert to other on training data only, then use that list of makes on the test data to avoid data leakage issue
+* From now on working on branches with pull requests instead unless we are only working on our own notebook
+* I ran over 500 trees, how to pick the best?
+* Try increasing max-depth
+* Min-depth set to 2
+
+</details>
+
 # 2021_05_20
 <details>
 <summary>Minutes</summary>
