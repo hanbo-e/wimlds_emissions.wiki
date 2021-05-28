@@ -1,3 +1,24 @@
+2021_05_27
+<details>
+<summary>Minutes</summary>
+
+* Generating all the possible trees is similar to the random forest
+* Good job presenting someone else's work
+* Good visualizations
+* Concern that 2020 is not a good year to test our model on due to potential covid factors
+* Our car policy needs to take into account any cars not handled by our model
+* Ordering the cars and discovering the fails faster is a very clever approach
+* Why is the precision/recall tradeoff our choice, not the clients? - Because precision will minimize the pollution, and with the priority queue not much change for client
+* What are we doing next? -Random Forest, -Explainer Dashboard, -Redo comparison on 2019
+* Consider getting data on if car is getting tested for change of ownership
+* Can gain of priority queue be held over years?
+* Testing sites in particular areas might be overloaded with our system early in the year
+* Testing sites might be overloaded with more re-tests early in the year
+* Alternative: A system in which a certain group of cars comes in more often
+* Expect push back from client if policy needs to be changed frequently
+
+</details>
+
 # 2021_05_25
 <details>
 <summary>Minutes</summary>
