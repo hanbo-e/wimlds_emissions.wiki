@@ -1,3 +1,56 @@
+# 2021_06_10
+<details>
+<summary>Minutes</summary>
+
+Questions from Nisha
+* What information goes into the score?
+* Can I communicate this to people?
+* Maybe zip-code data should not be included because of the sensitivity of SES
+* How would we split the evaluation groups
+<br>
+Comments from Holly
+* Presentation very clear and customer centric
+* The simulation of 'had we implemented solution in 2020' very good
+* The ides of an evaluation is good
+* Good contextualization (knowing about mechanical vs. electronic odometers causing data anomalies inspires confidence)
+<br>
+Comments from Kat
+* Good presentation in general
+* Good choice to focus on solution being implemented before summer
+* Presentation flag-posts on the left are a good choice
+* Solution slide too crowded - better to split into two
+* Graph might be too complex for non-data people
+* Using full data set to project the number of cars failing the test
+* Be consistent between using full sentences and fragments (summary slide inconsistent)
+<br>
+Comments from Noa
+* From perspective of client very clear presentation
+* 44% reduction in pollution might be a lot to promise
+* Switch the order of presentation - first show infographic with how many cars pulled of road, then show graph
+* Using slide animation can enhance the story telling and reduce information overload for viewer
+* Advise client that zip-code data not be ignored since the data already potentially has bias in the form of 'MAKE'
+* Suggesting using a drop-down good and understandable for non tech people
+* Define what we mean by 'failed car' at least for a tech audience
+<br>
+Comments from Holly
+* The A/B testing not so clear
+* A/B testing might not be the most practical solution, consider instead a pilot test station, quarterly analysis compared to previous year
+* Think about how much to tell the client about why the solution needs to be changed within two years
+* Emphasize to client that things like change in policies and unexpected human behavior might influence how good the system works and that is why it needs to be reevaluated
+<br>
+General Presentation Tips
+Structuring
+* Use flag posts either visual or auditory
+* Consider that the visuals compete with the auditory information for audiences attention - don't overload
+Tone
+* Wording can suggest being on client level or being an expert above client level
+Strategy
+* Choosing what to say to whom, when
+* If there is a mixed tech none-tech audience send technical report after presentation
+<br>
+
+</details>
+
 # 2021_05_27
 <details>
 <summary>Minutes</summary>
