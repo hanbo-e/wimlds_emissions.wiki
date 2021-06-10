@@ -51,6 +51,8 @@ Structuring
 
 Tone
 * Wording can suggest being on client level or being an expert above client level
+<br>
+
 Strategy
 * Choosing what to say to whom, when
 * If there is a mixed tech none-tech audience send technical report after presentation
