@@ -47,6 +47,7 @@ General Presentation Tips<br>
 Structuring
 * Use flag posts either visual or auditory
 * Consider that the visuals compete with the auditory information for audiences attention - don't overload
+<br>
 
 Tone
 * Wording can suggest being on client level or being an expert above client level
