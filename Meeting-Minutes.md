@@ -8,12 +8,14 @@ Questions from Nisha
 * Maybe zip-code data should not be included because of the sensitivity of SES
 * How would we split the evaluation groups
 <br>
+
 Comments from Holly<br>
 * Presentation very clear and customer centric
 * The simulation of 'had we implemented solution in 2020' very good
 * The ides of an evaluation is good
 * Good contextualization (knowing about mechanical vs. electronic odometers causing data anomalies inspires confidence)
 <br>
+
 Comments from Kat
 * Good presentation in general
 * Good choice to focus on solution being implemented before summer
@@ -23,6 +25,7 @@ Comments from Kat
 * Using full data set to project the number of cars failing the test
 * Be consistent between using full sentences and fragments (summary slide inconsistent)
 <br>
+
 Comments from Noa
 * From perspective of client very clear presentation
 * 44% reduction in pollution might be a lot to promise
