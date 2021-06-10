@@ -8,7 +8,7 @@ Questions from Nisha
 * Maybe zip-code data should not be included because of the sensitivity of SES
 * How would we split the evaluation groups
 <br>
-Comments from Holly
+Comments from Holly<br>
 * Presentation very clear and customer centric
 * The simulation of 'had we implemented solution in 2020' very good
 * The ides of an evaluation is good
