@@ -48,6 +48,10 @@ Strategy
 * Choosing what to say to whom, when
 * If there is a mixed tech none-tech audience send technical report after presentation
 <br>
+For Technical Handover
+* Slides might be useful
+* Talk more about the process than the implementation (why we did this more than the how)
+* Kat advises against going through a github repo as your audience can easily derail you
 
 </details>
 
