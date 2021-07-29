@@ -1,3 +1,28 @@
+# 2021_07_01
+<details>
+<summary>Minutes</summary>
+
+Feedback on E's presentation<br>
+* Use more visuals and less text
+* Problem and solution tied together well
+* Too detailed background information given length of talk
+* Add 'my contributions' slide
+* Usually don't show code, but in this case choice to show was OK
+* More of a summary at the end needed
+* Good explanation of Decision Tree
+* Slides could be formatted better
+* Better flagposting
+* Mix in a few client oriented slides with the tech oriented slides
+* Be prepared for "what you learned" questions
+* Careful with hammering in on data quality, be more positive about it
+* If you don't want to be asked about something, don't mention it (like the package)
+* For mixed audience say a word about precision and recall
+* It is possible to turn the question on the questioner, e.g. would you have used XGboost?
+* Prepare questions for the interviewers upfront
+
+
+</details>
+
 # 2021_06_10
 <details>
 <summary>Minutes</summary>
